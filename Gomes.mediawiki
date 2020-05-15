@@ -1,4 +1,4 @@
 Note on "Individual variation in susceptibility or exposure to SARS-CoV-2 lowers the herd immunity threshold" by M. Gabriella M. Gomes et al.
 
-Note: This was originally written about the [https://www.medrxiv.org/content/10.1101/2020.04.27.20081893v1.full.pdf first version] of this paper. Since then another version has appeared: currently we are up to [https://www.medrxiv.org/content/10.1101/2020.04.27.20081893v2 version two]. I don't think the changes fundamentally alter anything I've said.
+Note: This was originally written about the [https://www.medrxiv.org/content/10.1101/2020.04.27.20081893v1.full.pdf first version] of this paper. Since then another version has appeared: currently we are up to [https://www.medrxiv.org/content/10.1101/2020.04.27.20081893v2 version two]. I don't think the changes from v1 to v2 fundamentally alter anything I've said here.
 
