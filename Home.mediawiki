@@ -1,3 +1,1 @@
-
-* [[Gomes | Note on Gomes et al]], "Individual variation in susceptibility or exposure to SARS-CoV-2 lowers the
-herd immunity threshold"
+Not currently using this wiki because can't typeset maths on it. Instead using [http://sonorouschocolate.com/covid19/index.php?title=Main_Page external wiki located here].
